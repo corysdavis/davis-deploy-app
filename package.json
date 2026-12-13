@@ -1,5 +1,6 @@
 {
-  "name": "davis-deploy-app",
+    "name": "davis-deploy-app",
+  "homepage": "https://corysdavis.github.io/davis-deploy-app",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -12,7 +13,10 @@
     "react-scripts": "5.0.1",
     "web-vitals": "^2.1.4"
   },
-  "scripts": {
+    "scripts": {
+    "predeploy": "npm run build",
+    "postbuild": "node -e \"require('fs').copyFileSync('build/index.html','build/404.html')\"",
+    "deploy": "gh-pages -d build",
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
@@ -35,5 +39,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
