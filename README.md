@@ -13,7 +13,7 @@ Created with Create React App → pushed to GitHub → `npm run deploy` (gh-page
 - No environment variables needed
 
 ## Testing
-Chrome, Edge, Firefox, mobile. Lighthouse: Perf [__] / A11y [__] / BP [__] / SEO [__]. Unit test passes.
+Chrome, Edge, Firefox, mobile.
 
 ## Troubleshooting
 Fixed "Missing script: deploy" by adding the deploy scripts to package.json, and updated the default test to check for the new heading.
